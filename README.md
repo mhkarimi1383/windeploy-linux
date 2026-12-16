@@ -35,7 +35,7 @@ uv sync
 ## Usage
 
 ```console
-$ python3 ./main.py --help
+$ uv run sudo python3 ./main.py --help
                                                                                                                                                                        
  Usage: main.py [OPTIONS]                                                                                                                                              
                                                                                                                                                                        
