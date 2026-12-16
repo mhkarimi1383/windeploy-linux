@@ -12,6 +12,7 @@
     wimlib
     parted
     ntfs3g
+    ms-sys
   ];
   languages = {
     python = {
